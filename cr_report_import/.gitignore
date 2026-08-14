@@ -1,0 +1,15 @@
+# Ignore downloaded reports and saved sessions (may contain auth tokens / data)
+storage/
+downloads/
+node_modules/
+
+# Local credentials — never commit
+.env
+
+# Generated run artifacts
+download_report.json
+download_report.txt
+retry_baselines.json
+
+# Archived history zips
+history/

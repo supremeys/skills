@@ -1,0 +1,15 @@
+{
+  "name": "cr-report-import",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automate downloading QPM Fixed-CR reports via Playwright, then generate & import SQL.",
+  "scripts": {
+    "login": "node scripts/login.js",
+    "fetch-baselines": "node scripts/fetch_baselines.js",
+    "download": "node scripts/download_cr.js",
+    "download-cycle": "node scripts/download_cycle.js"
+  },
+  "dependencies": {
+    "playwright": "^1.47.0"
+  }
+}
